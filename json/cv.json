@@ -1,0 +1,33 @@
+{
+  "experience": [
+    {
+      "role": "Site Assistant",
+      "type": "Full Time",
+      "company": "#-#-#",
+      "location": "#-#-#",
+      "dates": "Sep 2024 - Dec 2025"
+    },
+    {
+      "role": "Frontend Intern",
+      "type": "Internship",
+      "company": "CodeCraft Studio",
+      "location": "#-#-#",
+      "dates": "Mar 2022 - Jun 2022"
+    },
+    {
+      "role": "Freelance Developer",
+      "type": "Remote",
+      "company": "Self-employed",
+      "location": "Online",
+      "dates": "2023 - present"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Fullstackutvecklare Javascript (2025)",
+      "type": "Full Time",
+      "school": "#-#-#",
+      "dates": "Sep 2023 - Jun 2025"
+    }
+  ]
+}
